@@ -1,0 +1,2 @@
+# Summary
+Whenever a system outage, maintenance event, or upgrade occurs, the Field Systems Team is responsible for conducting comprehensive application testing. This process ensures that all critical enterprise applications are fully operational, accessible, and performing as expected after changes to the system environment. The goal of this testing is to validate availability, functionality, and usability across all supported applications, minimizing downtime and maintaining business continuity. Here, you will find documentation for completing this testing.
