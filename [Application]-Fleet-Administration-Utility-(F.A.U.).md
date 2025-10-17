@@ -35,6 +35,11 @@ _Below is a list of features FAU offers:_
 | FAU - Unit Allocation Adjustment ||
 | FAU - Unit Query ||
 
+# Troubleshooting
+
+| # | Description | Resolution |
+--- | --- | ---
+| 1 | Failed to update unit allocation when unit identifier is non-numeric. | This is a known bug internal to the application. You can use the "FAU - Unit Allocation Adjustment" business utility to perform this unit allocation. |
 
 ## Reference
 
