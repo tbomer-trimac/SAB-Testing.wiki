@@ -34,8 +34,8 @@ For application details, see [Fleet Admin Utility (F.A.U.)](%5BApplication%5D-Fl
 
 | Test Level | Steps | Expected Result |
 -- | -- | --
-| Level 1 | Step 1 | Application should load and present you with the home screen. |
-| Level 2 | Steps 2 through 4 | Unit data should be loaded from the database and displayed on the screen. |
+| Level 1 | 1 | Application should load and present you with the home screen. |
+| Level 2 | 2 through 4 | Unit data should be loaded from the database and displayed on the screen. |
 
 ### Level 2 Expected Result
 <img width="80%" height="80%" alt="image" src="https://github.com/user-attachments/assets/3d5954bd-b8be-4b4e-b444-92b55910e261" />
