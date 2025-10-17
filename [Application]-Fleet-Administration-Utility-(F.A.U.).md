@@ -3,11 +3,11 @@ Here you can find some basic technical information on the Fleet Administration U
 
 # Environments
 
-| Environment | URL | Host | Database |
- --- | --- | --- | ---
-| Production | http://fau.trimac.com/ | TTSINETPRD ||
-|Test|http://fautst.trimac.com/| TTSINETTST ||
-|Dev|http://faudev.trimac.com/| TTSINETDEV ||
+| Environment | URL | Host | Database | Application Version |
+ --- | --- | --- | --- | ---
+| Production | http://fau.trimac.com/ | TTSINETPRD |||
+|Test|http://fautst.trimac.com/| TTSINETTST |||
+|Dev|http://faudev.trimac.com/| TTSINETDEV |SQLAPPDEV3\APPDEV2..FAU|2.1.0|
 
 ## Fleet Administration Utility
 ### Summary
@@ -18,6 +18,22 @@ _Below is a list of features FAU offers:_
 | Feature | Description | References |
 --- | --- | ---
 | Unit Allocation |||
+| Unit Allocation Import |||
+| License Renewal Forms |||
+| Managing Fleet and Weight Schedules |||
+| Managing Unit Data |||
+| Viewing Audit History |||
+| Managing Integration Data ||TMT, TMW|
+| Managing license information |||
+| Creating Units |||
+| Next Available Unit Number |||
+
+### TMW Reports/Business Utilities
+| Name | Description |
+--- | ---
+| FAU - Manage Code Values ||
+| FAU - Unit Allocation Adjustment ||
+| FAU - Unit Query ||
 
 
 ## Reference
