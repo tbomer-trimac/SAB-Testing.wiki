@@ -25,4 +25,4 @@ _Below is a list of features FAU offers:_
 _In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page._
 
 ### Related
-* Application testing for FAU
+* [Application testing for FAU](%5BTesting%5D-Fleet-Administration-Utility-(F.A.U.))
