@@ -1,11 +1,11 @@
 ## Summary
 _Here you will find instructions on how to complete applications testing for the Fleet Administration Utility application. This application has two levels of testing. **Level 1** testing tests the availability of the application and is used for basic testing after an outage. **Level 2** tests data retrieval and is used for changes that directly affect this application._
 
-| Environment | URL |
- --- | ---
-| Production | http://fau.trimac.com/ |
-|Test|http://fautst.trimac.com/|
-|Dev|http://faudev.trimac.com/|
+| Environment | URL | Host |
+ --- | --- | ---
+| Production | http://fau.trimac.com/ |TTSINETPRD|
+|Test|http://fautst.trimac.com/|TTSINETTST|
+|Dev|http://faudev.trimac.com/|TTSINETDEV|
 
 
 
@@ -37,3 +37,14 @@ _Here you will find instructions on how to complete applications testing for the
 
 ### Level 2 Expected Result
 <img width="80%" height="80%" alt="image" src="https://github.com/user-attachments/assets/3d5954bd-b8be-4b4e-b444-92b55910e261" />
+
+## Common Solutions
+
+1) I launched the application but it is not loading (no server error).
+> * Make sure you are connected to the VPN or accessing the application using the VDI.
+> * Make sure you are not trying to access the application over an SSL connection (not HTTP_**S**_)
+> * Make sure the IIS site and application pool is running on the server.
+
+2) I launched the application, but am presented with a server error.
+> * Make sure the IIS site and application pool is running on the server.
+> * Make sure the associated database is running for the application.
