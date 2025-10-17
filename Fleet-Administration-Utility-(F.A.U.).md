@@ -1,5 +1,5 @@
 ## Summary
-_Here you will find instructions on how to complete applications testing for the Fleet Administration Utility application._
+_Here you will find instructions on how to complete applications testing for the Fleet Administration Utility application. This application has two levels of testing. Level 1 testing tests the availability of the application and is used for basic testing after an outage. Level 2 tests data retrieval and is used for changes that directly affect this application._
 
 | Environment | URL |
  --- | ---
@@ -15,7 +15,10 @@ _Here you will find instructions on how to complete applications testing for the
 * **DO NOT USE HTTPS WHEN CONNECTING. DOING SO WILL CAUSE THE CONNECTION TO FAIL.**
 
 ## Steps
+#### Level 1 Testing
 1. Access the application using the environment URL specified in the summary of this page.
+
+#### Level 2 Testing
 2. Hover over the "Units" tab and select "Equipment Master" from the dropdown.
 <img width="758" height="295" alt="image" src="https://github.com/user-attachments/assets/6db81159-a29d-48fd-bfdc-c9c8ff2c9b17" />
 
