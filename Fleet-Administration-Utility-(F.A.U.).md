@@ -1,11 +1,13 @@
 ## Summary
 _Here you will find instructions on how to complete applications testing for the Fleet Administration Utility application. This application has two levels of testing. **Level 1** testing tests the availability of the application and is used for basic testing after an outage. **Level 2** tests data retrieval and is used for changes that directly affect this application._
 
-| Environment | URL | Host |
- --- | --- | ---
-| Production | http://fau.trimac.com/ |TTSINETPRD|
-|Test|http://fautst.trimac.com/|TTSINETTST|
-|Dev|http://faudev.trimac.com/|TTSINETDEV|
+For application details, see [Fleet Admin Utility (F.A.U.)](TODO).
+
+| Environment | URL |
+ --- | --- 
+| Production | http://fau.trimac.com/ |
+|Test|http://fautst.trimac.com/|
+|Dev|http://faudev.trimac.com/|
 
 
 
