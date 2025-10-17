@@ -1,7 +1,7 @@
 ## Summary
 _Here you will find instructions on how to complete applications testing for the Fleet Administration Utility application. This application has two levels of testing. **Level 1** testing tests the availability of the application and is used for basic testing after an outage. **Level 2** tests data retrieval and is used for changes that directly affect this application._
 
-For application details, see [Fleet Admin Utility (F.A.U.)](TODO).
+For application details, see [Fleet Admin Utility (F.A.U.)](%5BApplication%5D-Fleet-Administration-Utility-(F.A.U.)).
 
 | Environment | URL |
  --- | --- 
